@@ -34,8 +34,8 @@ const CITYS = [
       },
       {
         name: 'Consulta Externa y Hospital Día',
-        location: 'Calle 54 N 53-39',
-        gmap: 'https://www.google.com/maps?q=Calle+54+No+53-39,+Barranquilla,+Atlántico,+Colombia&output=embed',
+        location: 'Carrera 53 #55-66',
+        gmap: 'https://www.google.com/maps?q=Carrera+53+%2355-66,+Barranquilla,+Atlántico,+Colombia&output=embed',
         reference: undefined,
         tel: undefined,
         cel: { Generales: ['3160263883'] },
@@ -182,7 +182,10 @@ const CITYS = [
         gmap: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1962.5309624680735!2d-75.42700429427363!3d10.336929568310975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDIwJzEyLjkiTiA3NcKwMjUnMzQuOSJX!5e0!3m2!1ses!2sco!4v1568912361917!5m2!1ses!2sco',
         reference: undefined,
         tel: undefined,
-        cel: { Generales: ['315-3315223'] },
+        cel: {
+          'Citas médicas': ['3153315223'],
+          Administración: ['3160263880'],
+        },
       },
       {
         name: 'Hospitalización',
